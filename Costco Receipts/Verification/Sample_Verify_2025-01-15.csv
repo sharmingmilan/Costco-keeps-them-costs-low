@@ -1,0 +1,11 @@
+#,Receipt Date,Item Code,Full Product Name,Category,Taxable,Price,Suggested Owner,Owner,Notes
+1,01/15/2025,112233,Kirkland Signature Paper Towels 12-pack,Household,Y,$20.00,Shared,Shared,
+2,01/15/2025,223344,Kirkland Signature Dish Soap 90oz,Cleaning,N,$10.00,Shared,Shared,
+3,01/15/2025,334455,Kirkland Signature Chicken Breast 6-pack,Food,N,$20.00,Shared,Shared,Confirmed Shared (No)
+4,01/15/2025,445566,Fairlife Nutrition Plan Protein Shake 18-pack,Supplement,Y,$40.00,Person1,Person1,After $5 discount; confirmed Person1 (No)
+5,01/15/2025,556677,Generic Energy Drink Variety 24-pack,Beverage,Y,$22.00,Person1,Person1,After $3 discount; confirmed Person1 (No)
+6,01/15/2025,667788,Kirkland Signature Shampoo 33oz,Personal Care,N,$10.00,Person2,Person2,Personal care — confirmed Person2 (No)
+7,01/15/2025,778899,Kirkland Signature Toilet Paper 30-pack,Household,Y,$28.00,Shared,Shared,After $4 discount
+8,01/15/2025,889900,Nature's Path Organic Granola 2.2lb,Snack,N,$12.00,Person2,Person2,Confirmed Person2 (No)
+9,01/15/2025,990011,Kirkland Signature Frozen Stir Fry Vegetables 5lb,Pantry,N,$10.00,Shared,Shared,
+10,01/15/2025,101112,Kirkland Signature Extra Virgin Olive Oil 2L,Pantry,N,$18.00,Shared,Shared,

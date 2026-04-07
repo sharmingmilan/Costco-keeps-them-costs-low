@@ -1,0 +1,25 @@
+# ── Receipt source files ──────────────────────────────────────────────────────
+# Drop your own receipts into Receipts/ subfolders — they are excluded from
+# version control to protect your purchase history and personal data.
+**/Receipts/*.pdf
+**/Receipts/*.PDF
+**/Receipts/*.jpg
+**/Receipts/*.jpeg
+**/Receipts/*.JPG
+**/Receipts/*.png
+**/Receipts/*.PNG
+**/Receipts/*.heic
+**/Receipts/*.HEIC
+**/Receipts/*.webp
+
+# ── Generated output spreadsheets ────────────────────────────────────────────
+# Uncomment the lines below if you don't want to commit generated split files.
+# **/Output/*.xlsx
+# **/Output/*.xls
+
+# ── macOS ─────────────────────────────────────────────────────────────────────
+.DS_Store
+**/.DS_Store
+
+# ── Editor lock files (LibreOffice / OpenOffice) ──────────────────────────────
+**/.~lock.*
