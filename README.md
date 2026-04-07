@@ -6,23 +6,6 @@ A Claude-assisted system for splitting household purchases between two people. C
 
 ## File Structure
 
-### Mermaid
-```mermaid
-graph TD
-    A[📁 Receipts Management/] --> B[📄 CLAUDE.md\nHousemates · splitting rules · dietary restrictions]
-    A --> C[📄 README.md\nThis file]
-    A --> D[📁 _Archive/\nRetired files kept for reference]
-    A --> E[📁 Costco Receipts/]
-    A --> F[📁 Store Name/\nAdd per store or source]
-
-    E --> G[📄 CLAUDE.md\nStore-specific rules · workflow · output format]
-    E --> H[📄 Confirmed_Items.md\nItem assignment history]
-    E --> I[📁 Receipts/\nSource PDFs — read only · excluded from git]
-    E --> J[📁 Verification/\nCSV files Claude writes · you fill in]
-    E --> K[📁 Output/\nFinal split spreadsheets]
-```
-
-### ASCII
 ```
 Receipts Management/
 ├── CLAUDE.md               ← housemates, splitting rules, dietary restrictions
@@ -45,24 +28,6 @@ Receipts Management/
 
 ## Workflow
 
-### Mermaid
-```mermaid
-flowchart TD
-    A([Drop receipt PDF or photo\ninto Receipts/]) --> B([Start a new Claude session])
-    B --> C([Claude reads receipt\n+ Confirmed_Items.md])
-    C --> D([Resolve item names\nApply discounts\nCategorize items])
-    D --> E([Claude writes\nVerify_YYYY-MM-DD.csv\nto Verification/])
-    E --> F([Open in Apple Numbers\nor preferred spreadsheet app])
-    F --> G([Fill in the Owner column\nPerson1 · Person2 · Shared])
-    G --> H([File → Export To → CSV\nOverwrite the original file])
-    H --> I([Tell Claude it's done])
-    I --> J([Claude reads the filled CSV])
-    J --> K([Claude generates\nSplit_YYYY-MM-DD.xlsx\nto Output/])
-    K --> L([Claude updates\nConfirmed_Items.md])
-    L --> M([Done ✓])
-```
-
-### ASCII
 ```
 ┌─────────────────────────────────────────────────────────┐
 │                     NEW RECEIPT                         │
